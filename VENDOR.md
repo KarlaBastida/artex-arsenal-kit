@@ -1,4 +1,4 @@
-# VENDOR — copia fijada de artex-arsenal-kit
+﻿# VENDOR — copia fijada de artex-arsenal-kit
 
 Este repositorio es una **copia fijada (vendored)** de un proyecto de terceros.
 No se actualiza automáticamente y **no debe consumirse el repo original**.
@@ -51,7 +51,7 @@ Revisión estática del árbol en el commit indicado. Sin ejecución de código 
 ## Instalación
 
 ```bash
-git clone https://github.com/ropsxninja/artex-arsenal-kit.git
+git clone https://github.com/KarlaBastida/artex-arsenal-kit.git
 cd artex-arsenal-kit
 git checkout pinned-2026-12-18
 python3 scripts/artex_kit.py validate

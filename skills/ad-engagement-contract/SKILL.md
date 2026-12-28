@@ -1,11 +1,11 @@
----
+﻿---
 name: ad-engagement-contract
 description: Read FIRST on any Active Directory / Windows domain engagement. Defines the authorization boundary, the lockout and state-change rules, the evidence contract (what counts as proof), and the NeuroSploit Finding JSON shape with the artifact tags that drive attack-path chaining. Use whenever a task involves a domain, a DC, a Windows host, Kerberos, NTLM, LDAP, SMB, ADCS, or Entra hybrid identity.
 ---
 
 # AD engagement contract
 
-This is the shared contract every other `ad-*` skill assumes. Read it once per engagement, before touching the domain. It is adapted from the `neurosploit-rs` AD skill library (MIT, ropsxninja) and wired to ARTEX's scope, evidence and finding tools.
+This is the shared contract every other `ad-*` skill assumes. Read it once per engagement, before touching the domain. It is adapted from the `neurosploit-rs` AD skill library (MIT, KarlaBastida) and wired to ARTEX's scope, evidence and finding tools.
 
 ## 1. Authorization boundary
 
@@ -128,4 +128,4 @@ Keep a running list of every change made: object, attribute, prior value, new va
 
 Built-in AD chain: `ad-recon-enum` → `ad-credential-access` → `ad-coercion-relay` · `ad-adcs-escalation` · `ad-acl-delegation-abuse`. For broader network engagements use `pentest-internal-network`; for evidence handling use `finding-evidence`; for web/API pivots after credentials are obtained use `api-security` and `api-recon`. Follow this contract's authorization, lockout, state-change and cleanup rules even when the referenced follow-on playbooks are not installed.
 
-Attribution: adapted from the `neurosploit-rs` AD skills library (MIT License, ropsxninja).
+Attribution: adapted from the `neurosploit-rs` AD skills library (MIT License, KarlaBastida).
